@@ -1,0 +1,622 @@
+
+:host {
+  display: block;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #183047;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f8fb;
+}
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+.encabezado {
+  background: #082b49;
+  color: #fff;
+  border-bottom: 4px solid #16a6a1;
+}
+
+.encabezado-contenido {
+  width: min(1180px, calc(100% - 48px));
+  min-height: 100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.identidad-institucional {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.escudo {
+  width: 65px;
+  height: 65px;
+  border: 2px solid #7edbd3;
+  border-radius: 13px 13px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: #104b68;
+}
+
+.escudo span {
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.escudo small {
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+.institucion {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.institucion strong {
+  font-size: 15px;
+  letter-spacing: .5px;
+}
+
+.institucion span {
+  color: #9bd8d9;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  margin-top: 5px;
+}
+
+.encabezado-etiqueta {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #d5e8f2;
+}
+
+.punto-conexion {
+  width: 8px;
+  height: 8px;
+  background: #36d6b0;
+  border-radius: 50%;
+}
+
+/* =====================================
+   CONTENIDO
+===================================== */
+
+.contenido {
+  flex: 1;
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 65px 0 70px;
+}
+
+.bienvenida {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 54px;
+}
+
+.etiqueta-superior {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #078d91;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.2px;
+}
+
+.linea {
+  width: 28px;
+  height: 1px;
+  background: #53b9b3;
+}
+
+.bienvenida h1 {
+  color: #102f4a;
+  font-size: clamp(35px, 5vw, 53px);
+  line-height: 1.13;
+  letter-spacing: -1.8px;
+  margin: 23px 0 18px;
+  font-weight: 800;
+}
+
+.bienvenida h1 span {
+  color: #079b9a;
+  display: block;
+}
+
+.descripcion {
+  max-width: 690px;
+  margin: auto;
+  color: #667b8e;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =====================================
+   SELECCIÓN DE USUARIO
+===================================== */
+
+.seleccion {
+  margin-top: 30px;
+}
+
+.titulo-seccion {
+  margin-bottom: 22px;
+}
+
+.numero-seccion {
+  display: block;
+  color: #079b9a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.titulo-seccion h2 {
+  color: #15354f;
+  font-size: 23px;
+  margin: 8px 0 5px;
+}
+
+.titulo-seccion p {
+  color: #788b9a;
+  font-size: 13px;
+  margin: 0;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.tarjeta {
+  min-width: 0;
+  min-height: 245px;
+  padding: 22px 19px 18px;
+  text-align: left;
+  background: #fff;
+  border: 1px solid #e0e8ef;
+  border-radius: 13px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform .2s ease, box-shadow .2s ease,
+              border-color .2s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+  border-color: #50bdb7;
+  box-shadow: 0 13px 30px rgba(15, 54, 78, .09);
+}
+
+.tarjeta:focus-visible {
+  outline: 3px solid #16a6a1;
+  outline-offset: 3px;
+}
+
+.tarjeta-superior {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.icono {
+  width: 58px;
+  height: 58px;
+  border-radius: 13px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icono svg {
+  width: 29px;
+  height: 29px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.icono span {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  font-size: 9px;
+  font-weight: 800;
+  color: #71869a;
+  background: #fff;
+  padding: 3px;
+}
+
+.icono-estudiante {
+  background: #e5f3fa;
+  color: #17628a;
+}
+
+.icono-docente {
+  background: #e7f5f1;
+  color: #16816f;
+}
+
+.icono-administrativo {
+  background: #f0ebfa;
+  color: #7052a5;
+}
+
+.icono-visitante {
+  background: #fff2e4;
+  color: #bd782b;
+}
+
+.flecha {
+  color: #a4b4c0;
+  font-size: 22px;
+}
+
+.tarjeta-texto {
+  margin: 21px 0;
+}
+
+.tarjeta-texto h3 {
+  font-size: 18px;
+  color: #163650;
+  margin: 0 0 9px;
+}
+
+.tarjeta-texto p {
+  color: #748696;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.tarjeta-pie {
+  border-top: 1px solid #edf1f4;
+  padding-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #078f91;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+
+/* =====================================
+   INFORMACIÓN
+===================================== */
+
+.informacion {
+  margin-top: 27px;
+  padding: 19px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background: #eaf4f7;
+  border: 1px solid #dcebef;
+  border-radius: 10px;
+}
+
+.informacion-icono {
+  color: #137b91;
+}
+
+.informacion-icono svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+}
+
+.informacion strong {
+  font-size: 12px;
+  color: #174a62;
+}
+
+.informacion p {
+  margin: 5px 0 0;
+  color: #617b8b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   PANTALLA DE SELECCIÓN
+===================================== */
+
+.pantalla-seleccion {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.volver {
+  border: none;
+  background: transparent;
+  color: #087f87;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 10px 0;
+  margin-bottom: 25px;
+}
+
+.volver:hover {
+  color: #07516d;
+}
+
+.panel-seleccion {
+  background: #fff;
+  border: 1px solid #e0e8ef;
+  border-radius: 17px;
+  padding: 45px 40px;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(15, 54, 78, .05);
+}
+
+.panel-icono {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 25px;
+  border-radius: 18px;
+  background: #e4f5f3;
+  color: #078f91;
+  display: grid;
+  place-items: center;
+}
+
+.panel-icono svg {
+  width: 38px;
+  height: 38px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+
+.panel-seleccion h1 {
+  color: #123550;
+  font-size: 35px;
+  margin: 12px 0;
+}
+
+.panel-seleccion > p {
+  color: #748696;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.aviso-desarrollo {
+  margin: 28px 0;
+  padding: 17px;
+  border-radius: 10px;
+  background: #edf6fb;
+  display: flex;
+  gap: 12px;
+  text-align: left;
+}
+
+.aviso-punto {
+  width: 9px;
+  height: 9px;
+  min-width: 9px;
+  margin-top: 5px;
+  border-radius: 50%;
+  background: #1695a0;
+}
+
+.aviso-desarrollo strong {
+  font-size: 13px;
+  color: #164b68;
+}
+
+.aviso-desarrollo p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #688193;
+  margin: 5px 0 0;
+}
+
+.boton-regresar {
+  width: 100%;
+  min-height: 46px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  background: #087f87;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.boton-regresar:hover {
+  background: #076875;
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+.pie-pagina {
+  background: #082b49;
+  color: #d6e5ed;
+  padding: 24px 0 15px;
+}
+
+.pie-contenido {
+  width: min(1120px, calc(100% - 48px));
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.pie-institucion {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pie-institucion strong {
+  color: #70d0c8;
+  font-size: 21px;
+  font-weight: 900;
+}
+
+.pie-institucion span,
+.pie-derechos {
+  font-size: 11px;
+}
+
+.pie-derechos {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-align: right;
+}
+
+.pie-derechos span {
+  color: #8fa9ba;
+  font-size: 10px;
+}
+
+.pie-aviso {
+  width: min(1120px, calc(100% - 48px));
+  margin: 18px auto 0;
+  padding-top: 13px;
+  border-top: 1px solid rgba(255,255,255,.12);
+  text-align: center;
+  color: #8fa9ba;
+  font-size: 10px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 950px) {
+  .tarjetas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contenido {
+    padding-top: 48px;
+  }
+}
+
+@media (max-width: 600px) {
+  .encabezado-contenido {
+    width: calc(100% - 30px);
+    min-height: 82px;
+  }
+
+  .escudo {
+    width: 53px;
+    height: 53px;
+  }
+
+  .escudo span {
+    font-size: 16px;
+  }
+
+  .institucion strong {
+    font-size: 10px;
+  }
+
+  .institucion span {
+    font-size: 7px;
+    letter-spacing: .7px;
+  }
+
+  .encabezado-etiqueta {
+    display: none;
+  }
+
+  .contenido {
+    width: calc(100% - 30px);
+    padding: 45px 0;
+  }
+
+  .bienvenida {
+    margin-bottom: 40px;
+  }
+
+  .bienvenida h1 {
+    font-size: 36px;
+  }
+
+  .descripcion {
+    font-size: 13px;
+  }
+
+  .titulo-seccion h2 {
+    font-size: 20px;
+  }
+
+  .tarjetas {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .tarjeta {
+    min-height: 205px;
+  }
+
+  .informacion {
+    padding: 16px;
+  }
+
+  .pie-contenido {
+    width: calc(100% - 30px);
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pie-derechos {
+    text-align: left;
+  }
+
+  .pie-aviso {
+    width: calc(100% - 30px);
+  }
+
+  .panel-seleccion {
+    padding: 35px 20px;
+  }
+
+  .panel-seleccion h1 {
+    font-size: 29px;
+  }
+}
